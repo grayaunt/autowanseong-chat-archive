@@ -3,6 +3,15 @@
   "channel_url": "https://www.youtube.com/@autowanseong",
   "videos": [
     {
+      "id": "3oOZJluyEgM",
+      "title": "유튜브 보다가 버튼 한 번 누르면 캡처랑 재생 시각이 저장되는 크롬 확장을 안티그래비티 네온으로 만들었어요",
+      "kind": "영상",
+      "longform_verified": true,
+      "url": "https://www.youtube.com/watch?v=3oOZJluyEgM",
+      "scope": "제목·공개 목록 확인",
+      "tags": "유튜브 보다가 버튼 한 번 누르면 캡처랑 재생 시각이 저장되는 크롬 확장을 안티그래비티 네온으로 만들었어요"
+    },
+    {
       "id": "_f9ShAaoLrI",
       "title": "스트림덱 안 사고 직접 만들었더니 버튼 하나로 방송 화면이 바뀌어요",
       "kind": "영상",
