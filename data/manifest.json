@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-11-29T00:00:25.227344+00:00",
+  "updated_at": "2026-11-29T05:00:26.267568+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,49 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-769ba9a98e50440d1c4d",
+      "status": "published",
+      "kind": "digest",
+      "title": "유튜브 캡처·재생 시각 저장 크롬 확장 소개",
+      "summary": "해당 시간대에는 유튜브 화면 캡처와 재생 시각을 버튼 한 번으로 저장하는 크롬 확장 제작 영상이 안내됐다. 구체적인 사용법이나 후속 질의응답은 없어 정리할 공개 활용 정보는 제한적이었다.",
+      "tags": [
+        "유튜브",
+        "크롬 확장",
+        "화면 캡처"
+      ],
+      "topics": [
+        {
+          "title": "화면 캡처와 재생 시각 저장",
+          "body": "영상 안내에서는 유튜브를 보다가 버튼 한 번으로 캡처와 재생 시각을 저장하는 크롬 확장을 소개했다. 실제 사용 결과나 세부 사용법은 대화에 없었다."
+        },
+        {
+          "title": "크롬 확장 제작 영상",
+          "body": "안티그래비티 네온으로 해당 확장을 만들었다는 영상 소개가 있었다. 구체적인 제작 과정은 대화에 포함되지 않았다."
+        }
+      ],
+      "questions": [],
+      "links": [
+        {
+          "label": "유튜브 캡처·재생 시각 저장 확장 제작 영상",
+          "url": "https://www.youtube.com/watch?v=3oOZJluyEgM"
+        }
+      ],
+      "date": "2026-11-29",
+      "slot": "오전",
+      "period": {
+        "start": "2026-11-29T09:00:00+09:00",
+        "end": "2026-11-29T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-11-29T05:00:21.216708+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "56d256fd1a450e76339317ea44c7aec98012f18895aa5750baed208681f08c12",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-a66a7c0bf892e99d3c8c",
       "status": "published",
