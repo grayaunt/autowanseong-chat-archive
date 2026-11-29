@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-11-28T09:01:34.111695+00:00",
+  "updated_at": "2026-11-29T00:00:25.227344+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,33 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-a66a7c0bf892e99d3c8c",
+      "status": "published",
+      "kind": "digest",
+      "title": "휴일 인사 중심의 짧은 대화",
+      "summary": "해당 시간대에는 감사와 휴일 인사가 있었다. 함께 제공된 봇 요약은 이전 시간대를 다뤄 이번 요약에서 제외했다. 공개 활용 팁이나 구체적인 질문을 정리할 대화는 부족했다.",
+      "tags": [
+        "일상 인사"
+      ],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-11-29",
+      "slot": "새벽",
+      "period": {
+        "start": "2026-11-28T18:00:00+09:00",
+        "end": "2026-11-29T09:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-11-29T00:00:20.915296+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "b8b5108fcc44be00e286b00a4a282cf38874cce56be27ddd34dd04248511fbe8",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-395b3f06ebf01ccf6ae3",
       "status": "published",
