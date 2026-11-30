@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-11-30T00:00:21.725924+00:00",
+  "updated_at": "2026-11-30T05:00:18.564823+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,54 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-8425cbfde4b9c3dee639",
+      "status": "published",
+      "kind": "digest",
+      "title": "AI 브라우저 자동화와 발표·영상 제작 활용 소개",
+      "summary": "브라우저를 이용한 가격 검색 자동화와 말로 발표 자료·영상을 만드는 활용 사례가 영상으로 소개됐다. 대화방은 AI 업무 자동화와 콘텐츠 활용을 위한 공간이라는 운영 안내도 있었다. 구체적인 실행 과정이나 결과 검증은 대화에 제시되지 않았다.",
+      "tags": [
+        "AI 업무 자동화",
+        "브라우저 자동화",
+        "콘텐츠 제작",
+        "대화방 운영"
+      ],
+      "topics": [
+        {
+          "title": "브라우저 자동화와 콘텐츠 제작 사례",
+          "body": "클로드 코드와 어사이드 브라우저로 상품 가격을 검색하는 영상, 말로 발표 자료 5장과 46초 영상을 만드는 수업 사례 영상이 소개됐다. 이는 영상 소개 문구에 담긴 내용이며, 대화 안에서 사용 방법이나 성능을 검증한 내용은 없었다."
+        },
+        {
+          "title": "AI 활용 대화방의 질문 범위",
+          "body": "AI 업무 자동화와 콘텐츠 활용을 중심으로 질문해 달라는 운영 안내가 있었다. 개인적인 질문은 본인 계정의 AI를 이용해 달라는 요청도 나왔다."
+        }
+      ],
+      "questions": [],
+      "links": [
+        {
+          "label": "클로드 코드와 브라우저를 활용한 가격 검색 소개",
+          "url": "https://www.youtube.com/watch?v=TD0Ll98mwCw"
+        },
+        {
+          "label": "말로 발표 자료와 영상을 만드는 AI 수업 사례 소개",
+          "url": "https://www.youtube.com/watch?v=yVL-DtYWBcA"
+        }
+      ],
+      "date": "2026-11-30",
+      "slot": "오전",
+      "period": {
+        "start": "2026-11-30T09:00:00+09:00",
+        "end": "2026-11-30T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-11-30T05:00:13.491208+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "ecab82ae32d2048beb302286acbcb925c5fa2a486e5682afd5255089bb07d752",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-fc96693e379ba0eaae38",
       "status": "published",
