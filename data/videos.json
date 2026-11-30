@@ -3,6 +3,24 @@
   "channel_url": "https://www.youtube.com/@autowanseong",
   "videos": [
     {
+      "id": "yVL-DtYWBcA",
+      "title": "현장 실무자들과 AI 수업 4회, 말로 발표 자료 5장 만들고 46초 영상까지 갔어요",
+      "kind": "영상",
+      "longform_verified": true,
+      "url": "https://www.youtube.com/watch?v=yVL-DtYWBcA",
+      "scope": "제목·공개 목록 확인",
+      "tags": "현장 실무자들과 AI 수업 4회, 말로 발표 자료 5장 만들고 46초 영상까지 갔어요"
+    },
+    {
+      "id": "TD0Ll98mwCw",
+      "title": "클로드 코드에 한 줄 치면 어사이드 브라우저가 혼자 DJI 마이크 가격을 찾아요",
+      "kind": "영상",
+      "longform_verified": true,
+      "url": "https://www.youtube.com/watch?v=TD0Ll98mwCw",
+      "scope": "제목·공개 목록 확인",
+      "tags": "클로드 코드에 한 줄 치면 어사이드 브라우저가 혼자 DJI 마이크 가격을 찾아요"
+    },
+    {
       "id": "3oOZJluyEgM",
       "title": "유튜브 보다가 버튼 한 번 누르면 캡처랑 재생 시각이 저장되는 크롬 확장을 안티그래비티 네온으로 만들었어요",
       "kind": "영상",
