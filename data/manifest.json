@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-01T00:00:28.183190+00:00",
+  "updated_at": "2026-12-01T05:00:21.136759+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,48 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-0b7cc9f7d5590d13d7b3",
+      "status": "published",
+      "kind": "digest",
+      "title": "12월 1일 오전 공개 대화 요약",
+      "summary": "제공된 기록에는 봇의 영상 안내와 이전 대화 집계, 점심 인사만 있으며 실제 질문과 답변은 없습니다. 공개 영상 안내 외에 활용 팁이나 미해결 질문을 정리할 근거는 부족합니다.",
+      "tags": [
+        "영상 안내",
+        "대화 기록"
+      ],
+      "topics": [
+        {
+          "title": "AI 수업 질문 시간 영상 안내",
+          "body": "AI 수업 질문 시간을 다룬 새 유튜브 영상이 안내됐습니다. 안내에는 코덱스를 활용한 가사 작성과 노래 제작이 언급됐으나, 구체적인 활용 방법이나 질의응답 내용은 포함되지 않았습니다."
+        },
+        {
+          "title": "실제 대화 확인의 한계",
+          "body": "이전 시간대 요약과 전날 대화 집계가 포함됐지만, 해당 기록만으로 요청 시간대의 실제 질문이나 답변 내용을 확인할 수는 없습니다."
+        }
+      ],
+      "questions": [],
+      "links": [
+        {
+          "label": "안내된 공개 영상",
+          "url": "https://www.youtube.com/watch?v=qXvO0F9OgCY"
+        }
+      ],
+      "date": "2026-12-01",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-01T09:00:00+09:00",
+        "end": "2026-12-01T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-01T05:00:15.217152+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "3319581d4458d6c6007eb466dd792c7b6043b86afb00182ef86b572458ec5900",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-2487fa2305a6b38ca25e",
       "status": "published",
