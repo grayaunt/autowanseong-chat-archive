@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-11-30T09:00:27.438833+00:00",
+  "updated_at": "2026-12-01T00:00:28.183190+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,31 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-2487fa2305a6b38ca25e",
+      "status": "published",
+      "kind": "digest",
+      "title": "해당 시간대 실제 대화 자료 없음",
+      "summary": "입력에는 이전 시간대를 다룬 봇 요약만 있어, 요청 범위인 11월 30일 18시부터 12월 1일 09시까지의 실제 질문과 답변을 확인할 수 없습니다. 공개 활용 팁과 미해결 질문은 추가하지 않았습니다.",
+      "tags": [],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-01",
+      "slot": "새벽",
+      "period": {
+        "start": "2026-11-30T18:00:00+09:00",
+        "end": "2026-12-01T09:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-01T00:00:20.184595+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "89cfd2c00501e62206b46b0cec96b49adb98adbf17f995dd13d647a9a3978b56",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-bce8aa45e469e1d8691b",
       "status": "published",
