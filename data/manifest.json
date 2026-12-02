@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-02T00:00:26.945219+00:00",
+  "updated_at": "2026-12-02T05:00:20.118806+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,48 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-f70263c9697caafa9be5",
+      "status": "published",
+      "kind": "digest",
+      "title": "12월 2일 오전~오후 2시 대화 요약",
+      "summary": "관광 누리집 주소로 홍보 영상을 만드는 AI 교육 영상이 안내됐습니다. 그 밖에는 환영 안내와 짧은 인사가 주를 이뤘으며, 구체적인 활용 방법을 논의한 대화는 부족했습니다.",
+      "tags": [
+        "AI 활용",
+        "홍보 영상"
+      ],
+      "topics": [
+        {
+          "title": "누리집을 활용한 홍보 영상 제작",
+          "body": "관광 누리집 주소 하나로 1분 홍보 영상을 만든다는 제목의 교육 영상이 소개됐습니다. 대화에는 제작 절차나 결과에 관한 추가 설명은 없습니다."
+        },
+        {
+          "title": "AI 작업 활용 주제 안내",
+          "body": "환영 안내에서 영상·이미지 제작과 반복 업무 줄이기가 AI 활용 주제로 제시됐습니다. 구체적인 사용 사례나 질의응답은 이어지지 않았습니다."
+        }
+      ],
+      "questions": [],
+      "links": [
+        {
+          "label": "관광 누리집을 활용한 홍보 영상 제작 소개",
+          "url": "https://www.youtube.com/watch?v=iio5sFxRv04"
+        }
+      ],
+      "date": "2026-12-02",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-02T09:00:00+09:00",
+        "end": "2026-12-02T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-02T05:00:14.389196+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "d70388e8ca1f034a10f6ecac82d03e1e05ed08b5c61814f8e1471e21f9b78d1e",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-67f3e41cffadd864d26a",
       "status": "published",
