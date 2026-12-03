@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-03T05:00:13.737709+00:00",
+  "updated_at": "2026-12-03T09:00:22.936801+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,31 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-9f08f800e1938024dc0a",
+      "status": "published",
+      "kind": "digest",
+      "title": "12월 3일 오후 대화 요약: 정리할 실제 대화 부족",
+      "summary": "주어진 입력에는 이전 시간대의 집계 안내를 담은 봇 메시지만 있어, 요청 시간대의 실제 질의응답이나 공개 활용 팁을 정리할 근거가 부족합니다.",
+      "tags": [],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-03",
+      "slot": "오후",
+      "period": {
+        "start": "2026-12-03T14:00:00+09:00",
+        "end": "2026-12-03T18:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-03T09:00:15.536116+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "3298beddaab1c6884bd7ecfb09243500f8323ca1b024004498902fb34db61bc7",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-189488f3952f3d0eeac4",
       "status": "published",
