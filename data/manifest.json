@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-02T09:00:30.005566+00:00",
+  "updated_at": "2026-12-03T00:00:23.699659+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,31 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-8594c64f5c6ff94a87b7",
+      "status": "published",
+      "kind": "digest",
+      "title": "해당 시간대의 실제 대화 부족",
+      "summary": "입력에는 이전 시간대의 대화 부족을 안내한 봇 답변만 있어, 요청한 시간 범위의 실제 질의응답이나 공개 활용 팁을 정리할 근거가 부족합니다.",
+      "tags": [],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-03",
+      "slot": "새벽",
+      "period": {
+        "start": "2026-12-02T18:00:00+09:00",
+        "end": "2026-12-03T09:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-03T00:00:16.545460+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "55ae6e5fda3110d14ab9eee8c56237662ef5e0a882081f00fce3736dafd3708d",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-44724e34a2ad7824cebb",
       "status": "published",
