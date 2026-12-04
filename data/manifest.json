@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-04T05:00:14.224532+00:00",
+  "updated_at": "2026-12-04T09:00:24.408824+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,31 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-f253bc590d4f04d8702f",
+      "status": "published",
+      "kind": "digest",
+      "title": "공개 활용 팁을 정리할 대화 부족",
+      "summary": "제공된 대화는 이전 시간대 집계 안내, 입장 환영 안내와 인사로 구성되어 있습니다. 요청 시간 범위에서 구체적인 질의응답이나 공개 활용 팁을 정리할 근거가 부족합니다.",
+      "tags": [],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-04",
+      "slot": "오후",
+      "period": {
+        "start": "2026-12-04T14:00:00+09:00",
+        "end": "2026-12-04T18:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-04T09:00:17.313585+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "1ff352e7245599df452ca9c37aef56e6163a98e86e07962ba1515600cb809633",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-f30760c02ae8eb127bc4",
       "status": "published",
