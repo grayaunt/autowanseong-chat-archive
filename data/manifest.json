@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-04T09:00:24.408824+00:00",
+  "updated_at": "2026-12-05T00:00:23.444447+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,48 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-f1fb11a9f5ed5d59d6a6",
+      "status": "published",
+      "kind": "digest",
+      "title": "사내 규정 질의응답과 업무 절차 설계 도구 소개",
+      "summary": "제공된 대화에는 JeecgBoot의 사내 규정 질의응답과 신청 양식·결재 절차 설계 기능을 소개하는 봇 안내가 있습니다. 실제 사용 결과나 후속 질의응답은 포함되지 않았습니다.",
+      "tags": [
+        "JeecgBoot",
+        "지식베이스",
+        "업무 자동화"
+      ],
+      "topics": [
+        {
+          "title": "사내 규정을 활용한 질의응답",
+          "body": "봇 안내에서는 사내 규정을 지식베이스에 등록하면 AI가 질문과 관련된 내용을 찾아 답변에 활용할 수 있다고 소개했습니다."
+        },
+        {
+          "title": "신청 양식과 결재 절차 설계",
+          "body": "휴가 신청서 생성, 휴가 일수에 따른 승인 단계 설정, 월별 집계 보고서 작성이 활용 예시로 제시됐습니다. 실제 구현이나 작동 결과를 확인하는 대화는 없습니다."
+        },
+        {
+          "title": "도입 조건과 비용 안내",
+          "body": "봇 안내는 Apache 2.0 라이선스로 상업적 사용이 가능하며, 설치와 모델 설정이 필요하고 서버·모델 이용료는 별도라고 설명했습니다."
+        }
+      ],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-05",
+      "slot": "새벽",
+      "period": {
+        "start": "2026-12-04T18:00:00+09:00",
+        "end": "2026-12-05T09:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-05T00:00:14.544158+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "751012263cff24dbba11d9d337e11d0117307b3b121edea539ed10016ddd234a",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-f253bc590d4f04d8702f",
       "status": "published",
