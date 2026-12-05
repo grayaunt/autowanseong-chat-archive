@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-05T05:00:38.188012+00:00",
+  "updated_at": "2026-12-05T09:00:31.135348+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,31 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-88b9f7384d32880ec4fa",
+      "status": "published",
+      "kind": "digest",
+      "title": "12월 5일 14~18시 대화 기록 확인",
+      "summary": "제공된 메시지는 이전 시간대(09~14시)의 Aside 2.0 안내를 정리한 봇 요약입니다. 요청 시간대의 새로운 질문이나 사용 결과를 확인할 대화가 부족해, 공개 활용 팁과 미해결 질문을 별도로 선정하지 않았습니다.",
+      "tags": [],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-05",
+      "slot": "오후",
+      "period": {
+        "start": "2026-12-05T14:00:00+09:00",
+        "end": "2026-12-05T18:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-05T09:00:24.266084+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "aa992963c7b3c18d48462a06e4de0de2410320b7e998e1bf3f3531cf8256a41d",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-62b46a9e4754cb0d96f8",
       "status": "published",
