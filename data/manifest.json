@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-05T00:00:23.444447+00:00",
+  "updated_at": "2026-12-05T05:00:38.188012+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,44 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-62b46a9e4754cb0d96f8",
+      "status": "published",
+      "kind": "digest",
+      "title": "Aside 2.0 한국어 지원과 작업 확인 기능 안내",
+      "summary": "제공된 시간 범위에는 Aside 2.0의 한국어 지원과 사용 기능을 소개하는 봇 안내가 있었습니다. 업데이트 방법, AI 작업 활동 확인, 계정별 프로필 활용이 소개됐으며 실제 사용 결과나 후속 질문은 포함되지 않았습니다.",
+      "tags": [
+        "Aside 2.0",
+        "한국어 지원",
+        "작업 활동 확인"
+      ],
+      "topics": [
+        {
+          "title": "윈도우 업데이트와 한국어 지원",
+          "body": "봇 안내에서는 윈도우용 Aside의 화면 왼쪽 위 ‘업데이트’ 버튼으로 업데이트할 수 있으며, 2.0에서 메뉴와 기능의 한국어 표시를 지원한다고 소개했습니다."
+        },
+        {
+          "title": "AI 작업 활동 확인과 계정별 프로필",
+          "body": "봇 안내에서는 왼쪽 위 활동 아이콘으로 AI가 여는 탭과 수행 작업을 확인하고, 여러 계정을 사용할 때 계정마다 별도 프로필을 둘 수 있다고 설명했습니다. 실제 사용 결과를 확인하는 대화는 없었습니다."
+        }
+      ],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-05",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-05T09:00:00+09:00",
+        "end": "2026-12-05T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-05T05:00:30.646244+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "51b0c57641737e6fa2061413b83891222543fdd5d514ca33fef54e48eedeef78",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-f1fb11a9f5ed5d59d6a6",
       "status": "published",
