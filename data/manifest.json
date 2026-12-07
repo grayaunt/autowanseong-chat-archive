@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-07T00:00:20.125325+00:00",
+  "updated_at": "2026-12-07T05:00:32.524868+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,31 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-07b2cd0596e4e6af6791",
+      "status": "published",
+      "kind": "digest",
+      "title": "실제 질문·답변이 없는 시간대",
+      "summary": "입력에는 이전 시간대의 대화 부족을 알리는 봇 요약과 점심 인사만 있습니다. 이번 시간 범위에서 요약할 실제 질문·답변이나 공개 활용 팁은 확인되지 않아 주제와 미해결 질문을 선정하지 않았습니다.",
+      "tags": [],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-07",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-07T09:00:00+09:00",
+        "end": "2026-12-07T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-07T05:00:26.176217+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "729f5beeb011632dfd71fc6eb6eed17e91d99756d2c4123f3ae57167fb36055b",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-863017363b1fd6ccc517",
       "status": "published",
