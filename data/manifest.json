@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-10T00:00:34.009555+00:00",
+  "updated_at": "2026-12-10T05:00:24.143408+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,31 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-ff6121d9a6ba65d97383",
+      "status": "published",
+      "kind": "digest",
+      "title": "공개 활용 논의가 적었던 시간대",
+      "summary": "해당 시간대 입력에는 이전 대화 요약, 전날 대화 통계, 점심 안내 등 봇 메시지만 있었다. 새로운 활용 팁이나 구체적인 질의응답은 확인되지 않았다. 이전 기간의 대화 내용은 이번 시간대의 논의로 포함하지 않았다.",
+      "tags": [],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-10",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-10T09:00:00+09:00",
+        "end": "2026-12-10T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-10T05:00:16.632829+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "b8c221280dc5afb4caf916e7af6c264e83e475f322f03b6f91d62a109fa54802",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-964498f68f49f45a584f",
       "status": "published",
