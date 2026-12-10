@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-07T09:00:20.179061+00:00",
+  "updated_at": "2026-12-10T00:00:34.009555+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,49 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-964498f68f49f45a584f",
+      "status": "published",
+      "kind": "digest",
+      "title": "프롬프트를 연습장으로 활용하기와 AI 반응 영상 안내",
+      "summary": "프롬프트를 만능 해법보다 연습장으로 보고, 연습하면서 도움이 될 때 활용하자는 의견이 나왔다. 업무 맥락을 AI에게 설명하는 연습용 자료와 제미나이 네온 반응을 모은 영상도 안내됐다. 구체적인 활용 실험이나 결과를 논의한 대화는 적었다.",
+      "tags": [
+        "프롬프트 연습",
+        "업무 맥락 설명",
+        "AI 활용 자료"
+      ],
+      "topics": [
+        {
+          "title": "프롬프트는 연습 도구로 활용",
+          "body": "프롬프트를 만능으로 기대하기보다 연습장처럼 사용하고, 도움이 되는 상황에서 활용하자는 의견이 공유됐다. 관련 자료도 자신의 업무 사정을 AI에게 설명하는 연습장으로 소개됐으며, PDF를 홈페이지 자료실에서 무료로 받을 수 있다는 안내가 있었다."
+        },
+        {
+          "title": "제미나이 네온 반응 영상 안내",
+          "body": "제미나이 네온에 관한 반응 60개를 모은 영상이 안내됐다. 소개 문구에는 클로드에서 전환하겠다는 개발자 반응도 언급됐지만, 대화에서 성능 비교나 전환 효과가 검증되지는 않았다."
+        }
+      ],
+      "questions": [],
+      "links": [
+        {
+          "label": "제미나이 네온 반응 모음 영상",
+          "url": "https://www.youtube.com/watch?v=G6Rovv3M67I"
+        }
+      ],
+      "date": "2026-12-10",
+      "slot": "새벽",
+      "period": {
+        "start": "2026-12-09T18:00:00+09:00",
+        "end": "2026-12-10T09:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-10T00:00:27.836215+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "69571b6101fabbd90bbc3d2828c5cf1ad9e413baf5b174454cb9c24c3cf5be56",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-4abf9e02eb4d8a99cee8",
       "status": "published",
