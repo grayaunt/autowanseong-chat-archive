@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-11T00:00:23.192470+00:00",
+  "updated_at": "2026-12-11T05:00:33.399162+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,48 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-424c80c8c63d0b5eb4b4",
+      "status": "published",
+      "kind": "digest",
+      "title": "AI 에이전트 3종의 용도와 활용 예시",
+      "summary": "뮤즈·클로드 듀엣·피클의 변화와 용도를 묻는 질문에 봇이 쇼핑·여행 준비, 메일·일정 정리, 전화 업무로 나눠 설명했다. 출시와 이용 조건은 봇 답변에서 소개된 내용이며, 실제 사용 결과나 해결 확인은 대화에 없다.",
+      "tags": [
+        "AI 에이전트",
+        "업무 보조",
+        "활용 예시"
+      ],
+      "topics": [
+        {
+          "title": "쇼핑·여행 준비 요청",
+          "body": "봇은 뮤즈를 쇼핑과 여행 준비에 활용할 수 있다고 소개했다. 예산과 목적을 함께 제시해 숙소와 렌터카를 비교하도록 요청하는 예시가 나왔다."
+        },
+        {
+          "title": "메일·일정 기반 업무 정리",
+          "body": "봇은 클로드 듀엣을 연결한 메일과 캘린더를 바탕으로 준비할 일을 정리하는 도구로 설명했다. 회의 전에 읽을 메일과 답장할 일을 추려 달라는 요청이 활용 예시로 제시됐다."
+        },
+        {
+          "title": "전화 업무와 PC 앱 활용",
+          "body": "봇은 피클에 식당 예약 가능 여부처럼 전화로 확인할 일을 맡기는 예시를 들었다. 윈도우·맥 앱 출시도 소개했으나, 대화에는 실제 실행 결과가 없다."
+        }
+      ],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-11",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-11T09:00:00+09:00",
+        "end": "2026-12-11T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-11T05:00:27.449004+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "a22390769a87a8c5b7534d75f54abd718e9ead93751378bd7256afcaf85fdda5",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-aba3c802a1d9faccb690",
       "status": "published",
