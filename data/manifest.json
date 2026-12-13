@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-12T09:00:30.133120+00:00",
+  "updated_at": "2026-12-13T00:00:40.460780+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,45 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-a083b99715431989d487",
+      "status": "published",
+      "kind": "digest",
+      "title": "Astra 6.3 기능과 사용량 안내",
+      "summary": "Astra 6.3의 변경점을 묻는 질문에 봇이 영상·음성 분석, 코딩 개선, Codex Persistent 모드를 설명했다. 사용량 확대에 관한 안내도 있었으나, 입력에 확인 가능한 출처 URL은 없다. 이미지 생성량과 모델 사용량을 구분해 사용량 화면을 확인하라는 팁이 제시됐다.",
+      "tags": [
+        "Astra 6.3",
+        "Codex",
+        "사용량",
+        "영상 분석"
+      ],
+      "topics": [
+        {
+          "title": "주요 기능과 영상 활용 예시",
+          "body": "봇은 영상 속 동작과 소리를 함께 분석하는 기능, 기존 프로젝트의 코드 작성 방식 준수와 테스트 문제 대응 개선, 작업을 오래 이어가는 Persistent 모드를 소개했다. 영상 활용 예시로는 짧은 원본에서 도입부에 쓸 장면을 고르고 시작 시각과 화면·소리상의 이유를 요청하는 방법을 제안했다. 기능 설명은 대화 속 봇 안내이며, 입력에 검증 가능한 출처는 없다."
+        },
+        {
+          "title": "모델 사용량과 이미지 생성 한도 구분",
+          "body": "봇은 같은 요금제의 표준 속도에서 이전 모델 대비 기본 포함 사용량이 약 3배라는 안내를 제시했다. 이미지 생성에는 별도 한도가 있다고 설명하며, 작업 후 사용량 화면에서 어떤 항목이 차감되는지 확인하도록 권했다. 입력만으로 실제 한도나 차감 기준을 확정할 수는 없다."
+        }
+      ],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-13",
+      "slot": "새벽",
+      "period": {
+        "start": "2026-12-12T18:00:00+09:00",
+        "end": "2026-12-13T09:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-13T00:00:31.411980+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "0988615f73dc6ff3e8e7fc4de47330363f58ac79cc3ed41e3026bb2076db624d",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-9b82bb339ef6d3467d4d",
       "status": "published",
