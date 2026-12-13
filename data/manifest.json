@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-13T05:00:25.321995+00:00",
+  "updated_at": "2026-12-13T09:00:29.559120+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,31 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-371c033fd2209101908f",
+      "status": "published",
+      "kind": "digest",
+      "title": "12월 13일 오후 대화 요약",
+      "summary": "제공된 메시지는 이전 시간대의 대화를 정리한 봇 답변뿐이다. 지정된 시간 범위의 실질적인 질문이나 답변은 확인되지 않아 공개 활용 팁과 미해결 질문을 추리지 않았다.",
+      "tags": [],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-13",
+      "slot": "오후",
+      "period": {
+        "start": "2026-12-13T14:00:00+09:00",
+        "end": "2026-12-13T18:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-13T09:00:23.811691+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "aba97fa8697b531eb2f5df9906efb06049338731867efe0941c4c26ae6e72987",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-99c6d410ba9e35371939",
       "status": "published",
