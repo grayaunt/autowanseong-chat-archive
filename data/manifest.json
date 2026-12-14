@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-14T00:00:32.188946+00:00",
+  "updated_at": "2026-12-14T05:00:19.717200+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,44 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-a9f053effb017585d8b6",
+      "status": "published",
+      "kind": "digest",
+      "title": "AI 요청문 예시와 대화 아카이브 이용 안내",
+      "summary": "해당 시간대에는 환영 인사와 함께 AI 요청문 예시, PDF 자료, 대화 아카이브 이용 방법이 안내됐다. 구체적인 활용 질문이나 이용 결과에 관한 후속 논의는 없었다.",
+      "tags": [
+        "AI 요청문",
+        "자료 활용",
+        "대화 아카이브"
+      ],
+      "topics": [
+        {
+          "title": "AI 요청문 예시 활용",
+          "body": "봇은 하려는 일과 가까운 요청문 예시를 골라 상황에 맞게 수정하는 방법과 PDF 자료를 안내했다. 시작이 어려울 때는 원하는 일을 한 줄로 적어 도움을 요청하는 방식도 소개했다."
+        },
+        {
+          "title": "이전 대화와 자료 찾기",
+          "body": "이전에 나눈 이야기나 자료를 다시 찾는 용도로 대화 아카이브가 안내됐다. 입력에 공개 URL이나 구체적인 이용 사례는 포함되지 않았다."
+        }
+      ],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-14",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-14T09:00:00+09:00",
+        "end": "2026-12-14T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-14T05:00:14.211258+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "db1ccb90a07dedf1d059c4c65adb10eeae6f84272c5bc021117d0d4dd4707d20",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-768b5cf3bfd0e8ce3bf2",
       "status": "published",
