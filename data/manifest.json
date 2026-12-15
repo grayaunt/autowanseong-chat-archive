@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-15T00:00:33.061288+00:00",
+  "updated_at": "2026-12-15T05:00:20.932042+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,43 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-43d45c2c6bb72168d932",
+      "status": "published",
+      "kind": "digest",
+      "title": "점심 인사와 이전 대화 요약 안내",
+      "summary": "제공된 대화는 봇의 이전 대화 요약, 활동 집계, 점심 인사로 구성됐다. 이전 요약에는 AI 작업 요청문 예시와 자료 찾기 안내가 언급됐지만, 이번 입력에는 구체적인 활용 대화나 질문이 없었다.",
+      "tags": [
+        "봇 안내",
+        "대화 아카이브"
+      ],
+      "topics": [
+        {
+          "title": "이전 활용 안내의 재소개",
+          "body": "봇이 전달한 이전 시간대 요약에는 작업에 가까운 요청문 예시를 골라 상황에 맞게 바꾸는 방법과 대화 아카이브 안내가 담겼다. 이번 시간대에 새 활용 사례나 추가 설명은 없었다."
+        },
+        {
+          "title": "정기 안내와 점심 인사",
+          "body": "이전 날짜의 대화 활동 집계와 점심 인사가 제공됐다. 별도의 활용 질문이나 후속 답변은 없었다."
+        }
+      ],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-15",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-15T09:00:00+09:00",
+        "end": "2026-12-15T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-15T05:00:15.620029+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "a191486ff5583d5514935ab763445edbf133f63ca84254e028ca40ece67c8df3",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-84a36a2c5e45ea3acb3e",
       "status": "published",
