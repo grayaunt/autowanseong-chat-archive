@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-15T05:00:20.932042+00:00",
+  "updated_at": "2026-12-15T09:00:38.167806+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,44 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-6a6ee1dc9c30a45d6bff",
+      "status": "published",
+      "kind": "digest",
+      "title": "12월 15일 오후 대화: 이전 요약 안내",
+      "summary": "제공된 메시지는 이전 시간대 대화를 정리한 봇 답변 한 건이다. 작업 요청문을 상황에 맞게 바꾸는 방법과 대화 아카이브 안내가 간접적으로 언급됐으나, 이번 입력에는 구체적인 활용 질문이나 후속 답변이 없었다.",
+      "tags": [
+        "이전 대화 요약",
+        "작업 요청문",
+        "대화 아카이브"
+      ],
+      "topics": [
+        {
+          "title": "작업 요청문 활용 안내",
+          "body": "이전 요약에는 하려는 작업과 가까운 요청문 예시를 골라 상황에 맞게 바꾸는 방법이 언급됐다. 구체적인 예시나 적용 결과는 이번 입력에 포함되지 않았다."
+        },
+        {
+          "title": "대화 아카이브 안내",
+          "body": "이전 요약에서 자료 찾기와 대화 아카이브 안내가 언급됐다. 실제 안내 내용이나 공개 링크는 이번 입력에 없어 추가로 정리할 정보는 제한적이다."
+        }
+      ],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-15",
+      "slot": "오후",
+      "period": {
+        "start": "2026-12-15T14:00:00+09:00",
+        "end": "2026-12-15T18:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-15T09:00:26.534774+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "85d5fc34f855449bddaa907346be7b63e591b6fda933f8dda8e8f7501d1436b0",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-43d45c2c6bb72168d932",
       "status": "published",
