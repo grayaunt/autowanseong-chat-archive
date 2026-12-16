@@ -3,6 +3,15 @@
   "channel_url": "https://www.youtube.com/@autowanseong",
   "videos": [
     {
+      "id": "FmmCFGBkfRk",
+      "title": "클로드 코드를 아무리 잘 써도 AI가 못 가져가는 건 바로 나예요",
+      "kind": "영상",
+      "longform_verified": true,
+      "url": "https://www.youtube.com/watch?v=FmmCFGBkfRk",
+      "scope": "제목·공개 목록 확인",
+      "tags": "클로드 코드를 아무리 잘 써도 AI가 못 가져가는 건 바로 나예요"
+    },
+    {
       "id": "_Y0_8zDYPu0",
       "title": "GPT 6.3 아스트라 후기 100개 모아 보니 자는 동안 11분짜리 영화를 만든 사람까지 나왔어요",
       "kind": "영상",
