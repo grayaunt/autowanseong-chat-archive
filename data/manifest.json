@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-15T09:00:38.167806+00:00",
+  "updated_at": "2026-12-16T00:00:26.742651+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,40 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-0e67246b6215ccdddd80",
+      "status": "published",
+      "kind": "digest",
+      "title": "새 활용 정보를 정리하기에는 대화 부족",
+      "summary": "입력에는 이전 시간대 대화를 요약한 봇 답변 한 건만 있다. 요청문 활용과 대화 아카이브 안내가 간접적으로 언급됐으나, 지정 시간대의 구체적인 질문이나 답변은 없어 공개 활용 팁을 추가로 정리하기 어렵다.",
+      "tags": [],
+      "topics": [
+        {
+          "title": "작업 요청문 활용 언급",
+          "body": "이전 요약에 작업에 가까운 요청문 예시를 골라 상황에 맞게 바꾸는 방법이 언급됐다. 구체적인 예시나 적용 결과는 포함되지 않았다."
+        },
+        {
+          "title": "대화 아카이브 안내 언급",
+          "body": "이전 요약에 자료 찾기와 대화 아카이브 안내가 언급됐으나, 실제 안내 내용이나 공개 링크는 제공되지 않았다."
+        }
+      ],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-16",
+      "slot": "새벽",
+      "period": {
+        "start": "2026-12-15T18:00:00+09:00",
+        "end": "2026-12-16T09:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-16T00:00:20.387261+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "bedafa41e6990165eee77643977cead8cbe9681fae176af0bf745c2704aaee13",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-6a6ee1dc9c30a45d6bff",
       "status": "published",
