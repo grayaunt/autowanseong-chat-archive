@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-16T00:00:26.742651+00:00",
+  "updated_at": "2026-12-16T05:00:15.481790+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,48 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-014e299870a5e46f42f3",
+      "status": "published",
+      "kind": "digest",
+      "title": "새 영상 안내와 대화 자료의 한계",
+      "summary": "지정 시간대에는 이전 대화 요약, 새 영상 안내, 점심 인사 등 봇 메시지 3건이 포함됐다. 구체적인 활용 질문이나 답변은 없어 공개 활용 팁을 정리할 근거는 부족하다.",
+      "tags": [
+        "영상 안내",
+        "대화 아카이브"
+      ],
+      "topics": [
+        {
+          "title": "AI 활용 관련 새 영상 안내",
+          "body": "클로드 코드 활용과 AI가 대신할 수 없는 개인의 역할을 주제로 한 영상이 안내됐다. 입력에는 영상 본문이나 구체적인 활용 방법이 포함되지 않았다."
+        },
+        {
+          "title": "이전 대화 요약의 정보 범위",
+          "body": "이전 시간대 요약에는 요청문을 상황에 맞게 바꾸는 방법과 아카이브 안내가 간접적으로 언급됐다. 원문 예시나 적용 결과가 없어 이번 시간대의 활용 팁으로 확장하기는 어렵다."
+        }
+      ],
+      "questions": [],
+      "links": [
+        {
+          "label": "안내된 공개 영상",
+          "url": "https://www.youtube.com/watch?v=FmmCFGBkfRk"
+        }
+      ],
+      "date": "2026-12-16",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-16T09:00:00+09:00",
+        "end": "2026-12-16T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-16T05:00:10.900184+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "9771f10390c91562dcb3696a3d98e9463f7136f0354c46ca35fc66244f3bb0fb",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-0e67246b6215ccdddd80",
       "status": "published",
