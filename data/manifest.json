@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-17T00:00:30.319031+00:00",
+  "updated_at": "2026-12-17T05:00:17.783038+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,38 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-e1d0265d33875a6b88ba",
+      "status": "published",
+      "kind": "digest",
+      "title": "공개 영상 안내 중심의 기록",
+      "summary": "제공된 기록에는 이전 시간대 요약, 새 영상 안내, 점심 인사 등 봇 메시지 3건이 있다. 새 영상은 AI에 몸을 부여하는 주제의 토론으로 소개됐다. 구체적인 활용 질문이나 답변은 없어 공개 활용 팁과 미해결 질문을 정리할 근거가 부족하다.",
+      "tags": [
+        "영상 안내"
+      ],
+      "topics": [],
+      "questions": [],
+      "links": [
+        {
+          "label": "안내된 공개 영상",
+          "url": "https://www.youtube.com/watch?v=e_DfAJK6i5k"
+        }
+      ],
+      "date": "2026-12-17",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-17T09:00:00+09:00",
+        "end": "2026-12-17T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-17T05:00:12.279174+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "27df5c3e5a72925ffabd094eb260eb0863deb6384def0050b52a6c7d931f4429",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-fe1ac32775fffe3fba08",
       "status": "published",
