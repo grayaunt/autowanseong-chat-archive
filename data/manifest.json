@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-17T09:00:23.315367+00:00",
+  "updated_at": "2026-12-18T00:00:39.539343+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,48 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-878c40e0244e56fe6a4c",
+      "status": "published",
+      "kind": "digest",
+      "title": "AI로 만든 여행 브이로그 공개 안내",
+      "summary": "가평 청리움을 다룬 AI 제작 여행 브이로그의 공개 안내가 있었다. 제작 방법이나 활용 팁에 관한 후속 대화는 없어 구체적인 내용을 정리할 근거는 부족하다. 이전 시간대 대화의 요약은 이번 범위의 실제 대화에서 제외했다.",
+      "tags": [
+        "AI 영상",
+        "여행 브이로그"
+      ],
+      "topics": [
+        {
+          "title": "여행 브이로그 공개",
+          "body": "가평 청리움을 소재로 한 유튜브 영상이 안내됐다. 공개 링크에서 영상을 확인할 수 있다."
+        },
+        {
+          "title": "AI 영상 제작 관련 정보",
+          "body": "영상 제목에는 AI로 만든 여행 브이로그라고 소개됐지만, 사용 도구나 제작 과정에 관한 설명은 대화에 없었다."
+        }
+      ],
+      "questions": [],
+      "links": [
+        {
+          "label": "가평 청리움 AI 여행 브이로그",
+          "url": "https://www.youtube.com/watch?v=PKU_fJ9r_hQ"
+        }
+      ],
+      "date": "2026-12-18",
+      "slot": "새벽",
+      "period": {
+        "start": "2026-12-17T18:00:00+09:00",
+        "end": "2026-12-18T09:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-18T00:00:29.954365+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "ab61750fdb117c13b749bcdcec0d46434b0bdaec4fd63340b17eaff1e1933e07",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-d1d4b03e5ddb2eeb143c",
       "status": "published",
