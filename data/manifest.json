@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-19T05:00:23.713967+00:00",
+  "updated_at": "2026-12-19T09:00:31.535780+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,34 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-131ac98e681a449d4fe2",
+      "status": "published",
+      "kind": "digest",
+      "title": "개발 도구 밋업 관련 짧은 언급",
+      "summary": "개발 도구 관련 밋업과 모델 발표에 대한 짧은 언급이 있었다. 구체적인 질문이나 활용 방법, 후속 답변은 없어 공개 활용 팁으로 정리할 내용은 부족하다.",
+      "tags": [
+        "개발 도구",
+        "밋업"
+      ],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-19",
+      "slot": "오후",
+      "period": {
+        "start": "2026-12-19T14:00:00+09:00",
+        "end": "2026-12-19T18:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-19T09:00:25.885745+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "9655082c85061affb1465bc5940b3cd380859db72769f8f1ef0453ddcc0539cd",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-7e534c9686287f5b5d25",
       "status": "published",
