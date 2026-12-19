@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-18T09:00:12.119525+00:00",
+  "updated_at": "2026-12-19T05:00:23.713967+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,33 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-7e534c9686287f5b5d25",
+      "status": "published",
+      "kind": "digest",
+      "title": "점심 메뉴 제안과 인사",
+      "summary": "떡볶이와 주먹밥을 점심 메뉴로 제안하는 봇 안내가 있었다. 그 외 질문이나 후속 대화가 없어 공개 활용 팁을 정리할 내용은 부족하다.",
+      "tags": [
+        "점심 메뉴"
+      ],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-19",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-19T09:00:00+09:00",
+        "end": "2026-12-19T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-19T05:00:17.379831+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "585d6690003437c032d2991e9a04bb4b8e11de109a8102528c4478ca07ab00d3",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-85ae03f423d2cc0b9ada",
       "status": "published",
