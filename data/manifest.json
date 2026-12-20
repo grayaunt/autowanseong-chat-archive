@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-19T09:00:31.535780+00:00",
+  "updated_at": "2026-12-20T00:00:23.240762+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,44 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-12c0b71a399b135795b9",
+      "status": "published",
+      "kind": "digest",
+      "title": "커뮤니티 밋업 관련 공개 영상 안내",
+      "summary": "커뮤니티 밋업을 다룬 새 유튜브 영상이 안내됐다. 구체적인 활용 방법이나 질문·답변은 없어 공개 활용 팁으로 정리할 내용은 제한적이다.",
+      "tags": [
+        "커뮤니티 밋업",
+        "영상 안내"
+      ],
+      "topics": [
+        {
+          "title": "밋업 관련 영상 공개",
+          "body": "스레드 글쓰기와 거리 게임을 제목에서 소개한 커뮤니티 밋업 영상의 공개 링크가 공유됐다. 대화에는 영상 내용에 대한 추가 설명이나 후속 논의가 없었다."
+        }
+      ],
+      "questions": [],
+      "links": [
+        {
+          "label": "커뮤니티 밋업 관련 영상",
+          "url": "https://www.youtube.com/watch?v=fD_-HWGRbjs"
+        }
+      ],
+      "date": "2026-12-20",
+      "slot": "새벽",
+      "period": {
+        "start": "2026-12-19T18:00:00+09:00",
+        "end": "2026-12-20T09:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-20T00:00:18.421883+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "758146b0e4671c7cd56531d6fb77b31798f3b9776fb9573321f5f711eb48e95d",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-131ac98e681a449d4fe2",
       "status": "published",
