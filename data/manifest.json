@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-21T00:00:34.238184+00:00",
+  "updated_at": "2026-12-21T05:00:21.695921+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,31 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-af093abc57f2e8c9dd85",
+      "status": "published",
+      "kind": "digest",
+      "title": "공개 활용 주제를 확인하기 어려운 시간대",
+      "summary": "제공된 메시지는 이전 시간대의 요약, 전날 대화 집계, 점심 안내 등 봇 메시지 3건이다. 요청 시간대의 실제 질의응답이나 공개 활용 팁을 확인할 수 없어 주제와 미해결 질문을 추정하지 않았다.",
+      "tags": [],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-21",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-21T09:00:00+09:00",
+        "end": "2026-12-21T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-21T05:00:16.250435+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "9360bd7ebb8efd34d8230904e0bd2c14058b9a4dc49acb60af3900f4826ad329",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-8b70369de4da041479ec",
       "status": "published",
