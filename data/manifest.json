@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-21T09:00:26.023654+00:00",
+  "updated_at": "2026-12-22T00:00:27.701484+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,44 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-947a87dde0a4bc147264",
+      "status": "published",
+      "kind": "digest",
+      "title": "AI 비교 영상 공개 안내",
+      "summary": "제공된 대화에는 이전 시간대의 대화 부족을 알리는 봇 요약과 클로드·GPT(코덱스)를 비교하는 새 영상 안내가 있다. 실제 질의응답이나 구체적인 활용 팁은 확인되지 않아 영상 안내만 정리했다.",
+      "tags": [
+        "AI 비교",
+        "영상 안내"
+      ],
+      "topics": [
+        {
+          "title": "클로드·GPT(코덱스) 비교 영상",
+          "body": "클로드와 GPT(코덱스)의 지난 1년을 돌아보는 공개 영상이 안내됐다. 대화에 영상 내용이나 비교 결과는 제시되지 않았다."
+        }
+      ],
+      "questions": [],
+      "links": [
+        {
+          "label": "AI 비교 공개 영상",
+          "url": "https://www.youtube.com/watch?v=tK0WSIxp6AY"
+        }
+      ],
+      "date": "2026-12-22",
+      "slot": "새벽",
+      "period": {
+        "start": "2026-12-21T18:00:00+09:00",
+        "end": "2026-12-22T09:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-22T00:00:20.691673+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "5724eba336fbf1a0b2618fa894ae94c8a3bbb63ff7d3780beaae3bf50a92a53c",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-16dd58efee4a35ea3f59",
       "status": "published",
