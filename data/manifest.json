@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-23T05:00:12.285896+00:00",
+  "updated_at": "2026-12-23T09:00:23.511748+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,49 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-b8e1b45d5ff896b87692",
+      "status": "published",
+      "kind": "digest",
+      "title": "AI 활용 자료와 AI 비서 비교 영상 안내",
+      "summary": "입력에는 봇의 자료·영상 안내만 있으며, 실제 참여자의 논의나 질문·답변은 확인되지 않는다. AI 요청문 예시와 PDF, 대화 아카이브 이용 안내, AI 비서 비교를 주제로 한 새 영상 소개가 포함됐다.",
+      "tags": [
+        "AI 활용 자료",
+        "대화 아카이브",
+        "AI 비서"
+      ],
+      "topics": [
+        {
+          "title": "AI 요청문 자료와 아카이브 안내",
+          "body": "할 일과 가까운 요청문 예시를 골라 상황에 맞게 바꾸고 PDF를 받을 수 있다는 안내가 있었다. 이전 대화와 자료를 찾는 아카이브도 소개됐으나, 해당 URL은 입력에 포함되지 않았다."
+        },
+        {
+          "title": "AI 비서 비교 영상 소개",
+          "body": "한국의 AI 비서 비교를 주제로 한 새 영상이 안내됐다. 영상 내용에 대한 토론이나 평가 근거는 입력에 없어, 비교 결과는 요약하지 않았다."
+        }
+      ],
+      "questions": [],
+      "links": [
+        {
+          "label": "AI 비서 비교 주제 영상",
+          "url": "https://www.youtube.com/watch?v=MgaK-fISRmI"
+        }
+      ],
+      "date": "2026-12-23",
+      "slot": "오후",
+      "period": {
+        "start": "2026-12-23T14:00:00+09:00",
+        "end": "2026-12-23T18:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-23T09:00:16.905090+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "f83acc5550b2d8c4cde79527afa9062ff96fc68e3b416f9e79436cbaaad4b1b3",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-e4e3e66319e7b96c2852",
       "status": "published",
