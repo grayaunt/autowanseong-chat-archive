@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-24T05:00:14.097844+00:00",
+  "updated_at": "2026-12-24T09:00:18.316812+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,31 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-802100f850f920aea294",
+      "status": "published",
+      "kind": "digest",
+      "title": "12월 24일 14~18시 대화 아카이브",
+      "summary": "입력에는 이전 시간대의 대화 부족을 알리는 봇 요약만 포함돼 있다. 이번 시간대의 실제 질의응답이나 공개 활용 팁을 확인할 수 없어 주제와 미해결 질문을 선정하지 않았다.",
+      "tags": [],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-24",
+      "slot": "오후",
+      "period": {
+        "start": "2026-12-24T14:00:00+09:00",
+        "end": "2026-12-24T18:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-24T09:00:11.770879+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "7f0c59781a22333723db51fc9c873cc2d08ce3e2a01739d6458253009e2f8be3",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-156b9e35f50d6da665cd",
       "status": "published",
