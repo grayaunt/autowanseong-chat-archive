@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-25T00:00:26.267793+00:00",
+  "updated_at": "2026-12-25T05:00:16.325821+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,31 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-e39a44cccd32d9dad6dd",
+      "status": "published",
+      "kind": "digest",
+      "title": "12월 25일 오전~오후 대화 기록",
+      "summary": "입력에는 이전 시간대의 대화 부족을 알리는 봇 요약과 오므라이스 점심 안내만 포함돼 있다. 주어진 시간 범위의 실제 질의응답이나 공개 활용 팁을 확인할 수 없어 주제와 미해결 질문을 선정하지 않았다.",
+      "tags": [],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-25",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-25T09:00:00+09:00",
+        "end": "2026-12-25T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-25T05:00:09.749632+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "1910ee7b708a90d286528dcae2c60da67f00c6bb79184e37e6e5b1dceb4b7b51",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-df6a1180f1d30777093f",
       "status": "published",
