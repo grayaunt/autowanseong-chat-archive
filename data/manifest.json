@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-26T09:00:31.243818+00:00",
+  "updated_at": "2026-12-27T05:00:28.562228+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,34 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-47a574ff1ae50f99d3fe",
+      "status": "published",
+      "kind": "digest",
+      "title": "12월 27일 오전~오후 대화 기록",
+      "summary": "오전 9시부터 오후 2시까지 제공된 기록은 점심 안내, 전날 대화 집계, 이전 시간대 요약 등 봇 알림뿐입니다. 공개 활용 팁으로 정리할 실제 논의나 답변 없는 질문은 확인되지 않았습니다.",
+      "tags": [
+        "대화 자료 부족",
+        "봇 알림"
+      ],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-27",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-27T09:00:00+09:00",
+        "end": "2026-12-27T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-27T05:00:23.859067+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "210313b17bf3d4fe63f222368c7b716d28c165f3a8117eaeae26733423aa06a3",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-27b044ccafcffe3b1065",
       "status": "published",
