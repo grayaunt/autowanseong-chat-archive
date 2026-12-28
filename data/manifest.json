@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-28T00:00:38.686586+00:00",
+  "updated_at": "2026-12-28T05:00:31.630797+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,43 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-a84723b9bd4cff30c3b1",
+      "status": "published",
+      "kind": "digest",
+      "title": "12월 28일 오전~오후 초반 공개 대화 요약",
+      "summary": "제공된 기록에는 이전 시간대 대화 요약, 전날 활동 집계, 점심 안내 등 봇 메시지만 있다. 새 질문이나 후속 논의는 없어 공개 활용 팁이나 해결 여부를 추가로 정리할 근거는 부족하다.",
+      "tags": [
+        "대화 아카이브",
+        "정기 안내"
+      ],
+      "topics": [
+        {
+          "title": "이전 시간대 요약 안내",
+          "body": "매물 자료 수집과 비교 방식에 관한 이전 시간대 요약이 게시됐다. 해당 논의의 원문이나 새로운 후속 답변은 이번 입력에 없어, 현재 시간대에 진행된 논의로 다루지 않았다."
+        },
+        {
+          "title": "정기 안내",
+          "body": "전날 대화 활동 집계와 점심 안내가 게시됐다. 별도의 활용 팁이나 질의응답은 포함되지 않았다."
+        }
+      ],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-28",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-28T09:00:00+09:00",
+        "end": "2026-12-28T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-28T05:00:25.219845+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "e31bae749f5e49d3887fb1c57708e8923d93fcf094483bd1e4910da1e0b6dd7c",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-b81303abb4e2443fb45a",
       "status": "published",
