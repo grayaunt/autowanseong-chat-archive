@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-28T09:00:13.229991+00:00",
+  "updated_at": "2026-12-29T00:00:18.906213+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,48 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-5377b1688a49ded0eff5",
+      "status": "published",
+      "kind": "digest",
+      "title": "새 AI 영상 안내와 대화 기록 부족",
+      "summary": "제공된 기록에는 이전 시간대 요약과 새 영상 안내만 있어, 요청 시간대의 실제 질의응답이나 공개 활용 팁을 정리할 근거가 부족하다. 새 영상은 특정 장소를 AI로 실사판과 게임판으로 표현한 콘텐츠로 소개됐다.",
+      "tags": [
+        "AI 영상",
+        "공개 콘텐츠"
+      ],
+      "topics": [
+        {
+          "title": "AI 실사판·게임판 영상 안내",
+          "body": "특정 장소를 AI로 실사판과 게임판으로 표현한 새 영상의 공개 링크가 안내됐다. 제작 방법이나 활용 팁에 관한 설명은 기록에 없다."
+        },
+        {
+          "title": "요약 가능한 대화의 범위",
+          "body": "나머지 기록은 이전 시간대의 대화가 부족하다는 요약 안내다. 요청 시간대의 새 질문이나 답변을 확인할 수 없어 추가 주제를 도출하기 어렵다."
+        }
+      ],
+      "questions": [],
+      "links": [
+        {
+          "label": "안내된 AI 영상",
+          "url": "https://www.youtube.com/watch?v=m0FPiF2ghpQ"
+        }
+      ],
+      "date": "2026-12-29",
+      "slot": "새벽",
+      "period": {
+        "start": "2026-12-28T18:00:00+09:00",
+        "end": "2026-12-29T09:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-29T00:00:12.335254+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "cca3d6ffe8953e4ac0d54e14ae5201ed7cbbbd1cc02b5b7850bda9442d37b809",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-8579a504d0ce15efdb7a",
       "status": "published",
