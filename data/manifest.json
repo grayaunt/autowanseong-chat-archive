@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-29T00:00:18.906213+00:00",
+  "updated_at": "2026-12-29T05:00:27.620395+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,33 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-0fecdcabb2bcb0618b9c",
+      "status": "published",
+      "kind": "digest",
+      "title": "12월 29일 오전 대화 기록 요약",
+      "summary": "제공된 기록은 이전 시간대 요약, 전날 대화 건수 안내, 점심 인사로 구성돼 있다. 요청 시간대의 실제 질의응답이나 공개 활용 팁을 정리할 근거가 부족해 별도 주제를 선정하지 않았다.",
+      "tags": [
+        "대화 기록 부족"
+      ],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-29",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-29T09:00:00+09:00",
+        "end": "2026-12-29T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-29T05:00:21.952702+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "9df0ded787b59a828c7364f503a893e8ce4142094cc2f3c9fd11413d9133b738",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-5377b1688a49ded0eff5",
       "status": "published",
