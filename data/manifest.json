@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-29T05:00:27.620395+00:00",
+  "updated_at": "2026-12-30T05:00:18.919531+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,33 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-2667a8dc03d86ead3288",
+      "status": "published",
+      "kind": "digest",
+      "title": "점심 메뉴 안내",
+      "summary": "해당 시간대에는 감자수제비를 점심 메뉴로 소개하는 봇 안내만 있었다. 별도의 질문이나 후속 대화는 없어 공개 활용 팁으로 정리할 내용은 부족하다.",
+      "tags": [
+        "점심 안내"
+      ],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-30",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-30T09:00:00+09:00",
+        "end": "2026-12-30T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-30T05:00:13.636846+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "44aa5827672deaeef139c6ea42c562577932d22dd1950b49f690065b05621834",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-0fecdcabb2bcb0618b9c",
       "status": "published",
