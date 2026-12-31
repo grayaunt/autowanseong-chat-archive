@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-31T00:00:34.736968+00:00",
+  "updated_at": "2026-12-31T05:00:21.547633+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,31 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-1d639c39b98911316305",
+      "status": "published",
+      "kind": "digest",
+      "title": "공개 대화 요약 근거 부족",
+      "summary": "제공된 메시지는 이전 시간대의 요약 안내와 점심 메뉴 안내뿐이다. 요청된 시간 범위의 실제 질문과 답변이나 공개 활용 팁을 정리할 근거가 부족하다.",
+      "tags": [],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2026-12-31",
+      "slot": "오전",
+      "period": {
+        "start": "2026-12-31T09:00:00+09:00",
+        "end": "2026-12-31T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2026-12-31T05:00:16.766568+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "60ae0718814d3ef0d18e8b07ff824648282bdb9992855629dce3527b9b6e6374",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-3b71db671347d8c0249b",
       "status": "published",
