@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2027-01-01T00:00:32.670123+00:00",
+  "updated_at": "2027-01-01T05:00:17.967635+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,33 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-f107bfeadd86385dfe2c",
+      "status": "published",
+      "kind": "digest",
+      "title": "공개 활용 정보가 부족했던 시간대",
+      "summary": "입력에는 이전 시간대의 대화 요약, 전날의 대화 건수 안내, 점심 메뉴를 소개하는 봇 메시지만 있다. 해당 시간대의 구체적인 질의응답이나 공개 활용 팁을 정리할 자료는 부족하다.",
+      "tags": [
+        "봇 안내"
+      ],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2027-01-01",
+      "slot": "오전",
+      "period": {
+        "start": "2027-01-01T09:00:00+09:00",
+        "end": "2027-01-01T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2027-01-01T05:00:12.453563+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "2425166ccce1a7df20cece84ef122b7d67c2befd8b479fa90180d1c8f5bc7b88",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-53ce64a703e9598d453d",
       "status": "published",
