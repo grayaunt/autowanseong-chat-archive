@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2026-12-31T05:00:21.547633+00:00",
+  "updated_at": "2027-01-01T00:00:32.670123+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,43 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-53ce64a703e9598d453d",
+      "status": "published",
+      "kind": "digest",
+      "title": "연말 감사와 새해 인사",
+      "summary": "주어진 시간 범위에는 한 해를 마무리하는 감사 인사와 새해 덕담이 오갔다. 공개 활용 팁이나 질의응답은 포함되지 않았다.",
+      "tags": [
+        "연말 인사",
+        "새해 덕담"
+      ],
+      "topics": [
+        {
+          "title": "한 해를 마무리하는 감사",
+          "body": "함께 나눈 대화와 관심에 감사를 전하는 연말 인사가 공유됐다."
+        },
+        {
+          "title": "새해 덕담",
+          "body": "새해의 건강과 좋은 일을 기원하는 인사와 이에 화답하는 덕담이 오갔다."
+        }
+      ],
+      "questions": [],
+      "links": [],
+      "date": "2027-01-01",
+      "slot": "새벽",
+      "period": {
+        "start": "2026-12-31T18:00:00+09:00",
+        "end": "2027-01-01T09:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2027-01-01T00:00:26.424914+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "52af12c893938c37589be86246d157603872ff5e18cb33f99de6c0acc08cad8c",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-1d639c39b98911316305",
       "status": "published",
