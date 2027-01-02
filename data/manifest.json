@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "site_name": "이완성 아카이브",
-  "updated_at": "2027-01-02T00:00:15.227362+00:00",
+  "updated_at": "2027-01-02T05:00:20.103861+00:00",
   "collection_status": "active",
   "timezone": "Asia/Seoul",
   "schedule": [
@@ -11,6 +11,31 @@
     "23:00"
   ],
   "entries": [
+    {
+      "id": "digest-3fc82e63236c4e8dd26e",
+      "status": "published",
+      "kind": "digest",
+      "title": "공개 활용 주제를 정리할 대화 자료 부족",
+      "summary": "제공된 기록에는 이전 시간대의 자료 부족 안내, 전날 대화 건수 안내, 점심 인사만 있다. 지정 시간 범위의 실제 질의응답이나 공개 활용 팁을 정리할 근거가 부족하다.",
+      "tags": [],
+      "topics": [],
+      "questions": [],
+      "links": [],
+      "date": "2027-01-02",
+      "slot": "오전",
+      "period": {
+        "start": "2027-01-02T09:00:00+09:00",
+        "end": "2027-01-02T14:00:00+09:00",
+        "timezone": "Asia/Seoul"
+      },
+      "generated_at": "2027-01-02T05:00:15.631006+00:00",
+      "model": "gpt-6.1-sol",
+      "provenance": {
+        "source_sha256": "1ec52e5b4155574bda7de4b0f9aea67afc1a37ab7c01e6fed5cfdcc130da4fa5",
+        "scope": "owner_room_only",
+        "review_required": false
+      }
+    },
     {
       "id": "digest-0916a5f5fa65ee7eca2e",
       "status": "published",
